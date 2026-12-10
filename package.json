@@ -1,0 +1,18 @@
+{
+  "name": "sprint-review-businessmap-lancamentos",
+  "private": true,
+  "type": "module",
+  "description": "Sprint Review Squad Lan\u00e7amentos \u2014 Businessmap \u2192 Slides \u2192 DM Mari",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.7.8",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}

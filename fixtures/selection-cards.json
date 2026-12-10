@@ -1,0 +1,134 @@
+{
+  "sprintStart": "2026-11-23",
+  "sprintEnd": "2026-12-04",
+  "sprintStartIso": "2026-11-23T00:00:00.000-03:00",
+  "sprintEndIso": "2026-12-04T23:59:59.999-03:00",
+  "cards": [
+    {
+      "cardId": "fin-1",
+      "title": "Entrega radar sinais",
+      "columnName": "Done",
+      "owner": "luis.felipe",
+      "epicId": "epic-radar",
+      "epicTitle": "Radar de Sinais",
+      "initiativeId": "ini-radar",
+      "initiativeTitle": "Radar de Sinais",
+      "firstStartTime": "2026-11-24T12:00:00.000-03:00",
+      "firstEndTime": "2026-11-28T18:00:00.000-03:00",
+      "flow": [
+        {
+          "columnName": "In Progress",
+          "enteredAt": "2026-11-24T12:00:00.000-03:00",
+          "leftAt": "2026-11-28T18:00:00.000-03:00"
+        }
+      ]
+    },
+    {
+      "cardId": "wip-1",
+      "title": "WIP otimização PH",
+      "columnName": "In Progress",
+      "owner": "elany.farias",
+      "epicId": "epic-otim",
+      "epicTitle": "PH Otimização",
+      "initiativeId": "ini-otim",
+      "initiativeTitle": "Otimização e Confiabilidade de Dados (PH)",
+      "firstStartTime": "2026-11-25T10:00:00.000-03:00",
+      "flow": [
+        {
+          "columnName": "Downstream",
+          "enteredAt": "2026-11-25T10:00:00.000-03:00",
+          "leftAt": null
+        }
+      ]
+    },
+    {
+      "cardId": "up-1",
+      "title": "Upstream zyte fonte",
+      "columnName": "Requested",
+      "owner": "luis.felipe",
+      "epicId": "epic-zyte",
+      "epicTitle": "PH Zyte",
+      "initiativeId": "ini-zyte",
+      "initiativeTitle": "Novas Fontes Perfumaria - Zyte",
+      "firstStartTime": "2026-11-26T09:00:00.000-03:00",
+      "flow": [
+        {
+          "columnName": "In Progress",
+          "enteredAt": "2026-11-26T09:00:00.000-03:00",
+          "leftAt": "2026-11-27T09:00:00.000-03:00"
+        },
+        {
+          "columnName": "Requested",
+          "enteredAt": "2026-11-27T09:00:00.000-03:00",
+          "leftAt": null
+        }
+      ]
+    },
+    {
+      "cardId": "blk-1",
+      "title": "Bloqueio grade multimarca",
+      "columnName": "In Progress",
+      "owner": "ludson.froes.t_qexpert",
+      "epicId": "epic-grade",
+      "epicTitle": "Grade Multimarca",
+      "initiativeId": "ini-grade",
+      "initiativeTitle": "Grade Multimarca",
+      "isBlocked": true,
+      "blockReason": "Dependência de API",
+      "firstStartTime": "2026-11-24T08:00:00.000-03:00",
+      "flow": [
+        {
+          "columnName": "In Progress",
+          "enteredAt": "2026-11-24T08:00:00.000-03:00",
+          "leftAt": null
+        }
+      ]
+    },
+    {
+      "cardId": "cross-1",
+      "title": "[CROSS] ajuste pipeline BAU",
+      "columnName": "In Progress",
+      "owner": "luis.felipe",
+      "bauCrossHint": true,
+      "firstStartTime": "2026-11-29T11:00:00.000-03:00",
+      "flow": [
+        {
+          "columnName": "Doing",
+          "enteredAt": "2026-11-29T11:00:00.000-03:00",
+          "leftAt": null
+        }
+      ]
+    },
+    {
+      "cardId": "backlog-1",
+      "title": "Não deve aparecer backlog",
+      "columnName": "Backlog",
+      "owner": "luis.felipe",
+      "epicId": "epic-radar",
+      "epicTitle": "Radar de Sinais",
+      "flow": [
+        {
+          "columnName": "In Progress",
+          "enteredAt": "2026-11-24T12:00:00.000-03:00",
+          "leftAt": "2026-11-25T12:00:00.000-03:00"
+        }
+      ]
+    },
+    {
+      "cardId": "rta-1",
+      "title": "Não deve aparecer RTA",
+      "columnName": "Ready to Archive",
+      "owner": "elany.farias",
+      "epicId": "epic-otim",
+      "epicTitle": "PH Otimização",
+      "firstEndTime": "2026-11-30T12:00:00.000-03:00",
+      "flow": [
+        {
+          "columnName": "In Progress",
+          "enteredAt": "2026-11-24T12:00:00.000-03:00",
+          "leftAt": "2026-11-30T12:00:00.000-03:00"
+        }
+      ]
+    }
+  ]
+}
